@@ -47,7 +47,7 @@
         "code.claude.com : demos, pricing, and product details"
       ],
       "content_hash": "643439a00f3f",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Claude Code Overview",
       "updated_at": "2026-11-25T12:06:37.718739"
     },
@@ -154,7 +154,7 @@
         "Extend Claude Code"
       ],
       "content_hash": "1a3e7cce140b",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Claude Code Tutorials",
       "updated_at": "2026-11-22T12:05:23.989634"
     },
@@ -322,7 +322,7 @@
         "August 27, 2026"
       ],
       "content_hash": "4c25ffe8c77b",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Anthropic Release Notes",
       "updated_at": "2026-11-25T12:06:37.718739"
     },
@@ -352,7 +352,7 @@
         "ChatGPT Capabilities"
       ],
       "content_hash": "e9db8f6057f2",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Prompt engineering best practices for ChatGPT",
       "updated_at": null
     },
@@ -495,7 +495,7 @@
         "Restart Codex after updating your configuration. The project-level trust_level = \"untrusted\" setting is separate and remains supported."
       ],
       "content_hash": "94170915c1b9",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Using Codex with your ChatGPT plan",
       "updated_at": null
     },
@@ -663,7 +663,7 @@
         "Site owners and editors on Plus and Pro can select Edit site from a published Site in a desktop browser to continue editing in ChatGPT, review changes, and publish when ready."
       ],
       "content_hash": "dc3120117e74",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "ChatGPT Release Notes",
       "updated_at": "2026-11-24T12:06:40.394765"
     },
@@ -702,7 +702,7 @@
         "Join OpenAI Academy today"
       ],
       "content_hash": "b0fd7b7f54e5",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Codex Academy",
       "updated_at": null
     },
@@ -750,7 +750,7 @@
         "Start building with Codex"
       ],
       "content_hash": "5f1b0267fbb3",
-      "last_seen_at": "2026-11-28T12:01:48.616731",
+      "last_seen_at": "2026-11-29T12:02:06.325807",
       "title": "Codex Overview",
       "updated_at": null
     }
@@ -1456,13 +1456,6 @@
       "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
       "url": "http://arxiv.org/abs/2611.12856v1"
     },
-    "7d0a2e18d7f0fcc299c3f791e9df3e27b75329e7": {
-      "kind": "Paper",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "arXiv",
-      "title": "Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale",
-      "url": "http://arxiv.org/abs/2610.18522v1"
-    },
     "7ed6398608ce26b4e53d9c7da763812237df1aad": {
       "kind": "Blog",
       "sent_at": "2026-10-29T12:06:53.602089",
@@ -1561,13 +1554,6 @@
       "title": "Anthropic Release Notes",
       "url": "https://docs.anthropic.com/en/release-notes/overview"
     },
-    "8e91162d4765133a3adbaca8c8bfd53ca2132656": {
-      "kind": "Blog",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "Simon Willison",
-      "title": "Quoting Geoffrey Huntley",
-      "url": "https://simonwillison.net/2026/Oct/13/geoffrey-huntley/"
-    },
     "909544d2d282b4c443c9ab34fd3d0dbafc11ea4f": {
       "kind": "Blog",
       "sent_at": "2026-11-11T12:06:20.938683",
@@ -1616,13 +1602,6 @@
       "source": "Anthropic Docs",
       "title": "Anthropic Release Notes",
       "url": "https://docs.anthropic.com/en/release-notes/overview"
-    },
-    "9ada4a62ecb9b7c7c2eff247b2ddd42c1108493d": {
-      "kind": "Paper",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "arXiv",
-      "title": "ReTerm: Recovery Training for Self-Improving Terminal Agents",
-      "url": "http://arxiv.org/abs/2610.18484v1"
     },
     "9af8c07a164f0b21601815458110fea036b2520c": {
       "kind": "Blog",
@@ -1876,13 +1855,6 @@
       "title": "Sync real-time Stripe data to Supabase with Stripe Data Pipeline",
       "url": "https://supabase.com/blog/stripe-data-pipeline-now-syncs-real-time-data-to-supabase"
     },
-    "c68818edc729900358c9bfc0ee2feff22ab2fd9d": {
-      "kind": "Blog",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "Supabase Blog",
-      "title": "Declarative Schemas 2.0 with pg-delta",
-      "url": "https://supabase.com/blog/declarative-schemas-2-0-pg-delta"
-    },
     "c78ecd89b37f829f8adb82c1304bd4935172c421": {
       "kind": "Blog",
       "sent_at": "2026-11-06T12:06:07.095296",
@@ -2072,13 +2044,6 @@
       "title": "EnvOS: Auditing Computer-Use Agents When the World Moves On : Phenomenon-Based Task Construction, Certification, and Evidence-Based Evaluation",
       "url": "http://arxiv.org/abs/2610.40246v1"
     },
-    "ef0767233482bedbcea392b3742271da92c2b283": {
-      "kind": "Blog",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "Supabase Blog",
-      "title": "Ship changes to your Supabase backend with Grok Bot",
-      "url": "https://supabase.com/blog/ship-changes-to-your-supabase-backend-with-grok-bot"
-    },
     "f1aea4a6bb2d6d90d8bf9975a69f0994d1e6b99b": {
       "kind": "Blog",
       "sent_at": "2026-10-21T12:07:40.757373",
@@ -2156,13 +2121,6 @@
       "title": "Anthropic Release Notes",
       "url": "https://docs.anthropic.com/en/release-notes/overview"
     },
-    "fa6d58caca0a3b68f880454140c7138a7e07ad83": {
-      "kind": "Blog",
-      "sent_at": "2026-10-14T12:05:52.861839",
-      "source": "Martin Fowler",
-      "title": "Are Harnesses Worth the Cost?",
-      "url": "https://martinfowler.com/articles/are-harnesses-worth-the-cost.html"
-    },
     "fb1780ef3f037d5a8a978ce02648393936a7cfb9": {
       "kind": "Blog",
       "sent_at": "2026-11-05T12:06:48.488963",
@@ -2176,6 +2134,13 @@
       "source": "Neon Blog",
       "title": "Lakebase Postgres is built on object storage, but 99.99999% of reads never touch it",
       "url": "https://neon.com/blog/lakebase-postgres-reads-never-touch-object-storage"
+    },
+    "ffa42bb33567d511b22140ab062c2a30558cd5dd": {
+      "kind": "Blog",
+      "sent_at": "2026-11-29T12:05:25.411635",
+      "source": "Hacker News",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
     }
   },
   "watchlist_seen": {
@@ -2183,7 +2148,6 @@
     "https://blog.cloudflare.com/choosing-quepaxa/": "2026-11-12T12:07:21.805082",
     "https://blog.cloudflare.com/clairic-extraction-model/": "2026-10-20T12:05:14.915294",
     "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/": "2026-10-16T12:05:32.016399",
-    "https://blog.cloudflare.com/d1-control-plane/": "2026-10-14T12:05:52.861992",
     "https://blog.cloudflare.com/ddos-threat-report-2026-q3/": "2026-10-30T12:06:54.945777",
     "https://blog.cloudflare.com/deploy-with-void/": "2026-10-16T12:05:32.016399",
     "https://blog.cloudflare.com/dns-targeted-zone-builds/": "2026-11-03T12:05:35.152916",
@@ -2212,7 +2176,6 @@
     "https://blog.cloudflare.com/protect-your-netscaler-gateway/": "2026-10-20T12:05:14.915294",
     "https://blog.cloudflare.com/q3-2026-internet-disruption-summary/": "2026-10-28T12:05:39.312639",
     "https://blog.cloudflare.com/quad9-withdrawal-from-france/": "2026-11-18T12:05:35.330310",
-    "https://blog.cloudflare.com/rewinding-the-exponential/": "2026-10-14T12:05:52.861992",
     "https://blog.cloudflare.com/ruby2shell-waf-protection/": "2026-11-21T12:06:14.463281",
     "https://blog.cloudflare.com/search-for-agents/": "2026-11-26T12:06:01.721987",
     "https://blog.cloudflare.com/spend-management/": "2026-11-14T12:06:33.029457",
@@ -2246,7 +2209,6 @@
     "https://openai.com/index/heimstaden": "2026-11-03T12:05:35.152916",
     "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": "2026-11-11T12:06:20.938855",
     "https://openai.com/index/helping-websites-express-ai-training-preferences": "2026-10-31T12:06:05.973708",
-    "https://openai.com/index/higgsfield-longer-videos-voice": "2026-10-14T12:05:52.861992",
     "https://openai.com/index/how-we-detect-frontier-model-misalignment": "2026-10-30T12:06:54.945777",
     "https://openai.com/index/introducing-chatgpt-for-sales": "2026-11-18T12:05:35.330310",
     "https://openai.com/index/introducing-chatgpt-wallet": "2026-11-14T12:06:33.029457",
@@ -2275,7 +2237,6 @@
     "https://openai.com/index/strengthening-online-child-safety": "2026-11-17T12:05:42.137677",
     "https://openai.com/index/ted-taylor-restaurant": "2026-10-21T12:07:40.757503",
     "https://openai.com/index/terminal-x": "2026-10-21T12:07:40.757503",
-    "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic": "2026-10-14T12:05:52.861992",
     "https://openai.com/index/the-future-of-the-firm": "2026-10-29T12:06:53.602298",
     "https://openai.com/index/the-kings-trust-and-openai": "2026-11-16T12:05:47.751347",
     "https://openai.com/index/third-moment-research": "2026-10-15T12:05:43.021804",
@@ -2285,7 +2246,6 @@
     "https://www.anthropic.com/news/announcements": "2026-10-23T12:05:56.559813",
     "https://www.anthropic.com/news/features": "2026-10-21T12:07:40.757503",
     "https://www.anthropic.com/news/public-benefit-fund": "2026-10-19T12:05:51.076240",
-    "https://www.anthropic.com/news/roadshow-launch": "2026-11-10T12:08:39.514895",
-    "https://www.anthropic.com/news/singapore-office-opening": "2026-10-14T12:05:52.861992"
+    "https://www.anthropic.com/news/roadshow-launch": "2026-11-10T12:08:39.514895"
   }
 }
