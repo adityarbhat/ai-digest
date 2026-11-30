@@ -47,7 +47,7 @@
         "code.claude.com : demos, pricing, and product details"
       ],
       "content_hash": "643439a00f3f",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Claude Code Overview",
       "updated_at": "2026-11-25T12:06:37.718739"
     },
@@ -154,7 +154,7 @@
         "Extend Claude Code"
       ],
       "content_hash": "1a3e7cce140b",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Claude Code Tutorials",
       "updated_at": "2026-11-22T12:05:23.989634"
     },
@@ -322,7 +322,7 @@
         "August 27, 2026"
       ],
       "content_hash": "4c25ffe8c77b",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Anthropic Release Notes",
       "updated_at": "2026-11-25T12:06:37.718739"
     },
@@ -352,7 +352,7 @@
         "ChatGPT Capabilities"
       ],
       "content_hash": "e9db8f6057f2",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Prompt engineering best practices for ChatGPT",
       "updated_at": null
     },
@@ -482,10 +482,10 @@
         "No. OpenAI Support does not reset ChatGPT or Codex usage limits. If you reach a limit, wait until it resets or use another available option shown in your account.",
         "If you believe your usage was counted incorrectly, or access has not returned after the stated reset time, contact Support so we can investigate.",
         "How do one-time usage-limit resets work?",
-        "OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed.",
+        "OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed. Eligible ChatGPT Business users who received the November 24, 2026, banked reset have seven days from the grant to use it. See How resets work in Codex to find your reset and check its expiration.",
         "An automatic reset is applied directly to the usage limits covered by the announcement. The automatic reset itself is not saved for later. Usage after it is applied counts toward your refreshed allowance. Some offers may also include a separate banked reset. If you receive one, check your account or the offer for redemption and expiration details.",
         "We do not provide an additional reset, credit, refund, or other compensation solely because you were not eligible for a one-time reset, did not notice a correctly applied reset, or did not use a banked reset before its stated expiration.",
-        "Contact Support if your usage appears incorrect, access has not returned after the stated reset time, or you believe a reset you were eligible to receive was not applied as described.",
+        "For free promotional resets, Support does not investigate whether a reset should have been granted or applied. For other usage issues, contact Support if your usage appears incorrect or access has not returned after the stated reset time.",
         "Why does Codex fail to start with approval_policy = \"untrusted\"?",
         "Codex no longer supports the untrusted approval policy. If your configuration still uses it, Codex may fail to start with this error: approval_policy = \"untrusted\" is no longer supported; remove this setting.",
         "This change applies to Codex CLI version 0.149.0 and later, the Codex desktop app version 26.818.31338 and later on macOS, Windows, and Linux, and the Codex VS Code extension version 26.818.31338 and later.",
@@ -494,10 +494,10 @@
         "For a restrictive alternative, set sandbox_mode = \"read-only\" and approval_policy = \"on-request\".",
         "Restart Codex after updating your configuration. The project-level trust_level = \"untrusted\" setting is separate and remains supported."
       ],
-      "content_hash": "94170915c1b9",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "content_hash": "03bb3c69f104",
+      "last_seen_at": "2026-11-30T12:05:08.043943",
       "title": "Using Codex with your ChatGPT plan",
-      "updated_at": null
+      "updated_at": "2026-11-30T12:05:08.043943"
     },
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
       "blocks": [
@@ -663,7 +663,7 @@
         "Site owners and editors on Plus and Pro can select Edit site from a published Site in a desktop browser to continue editing in ChatGPT, review changes, and publish when ready."
       ],
       "content_hash": "dc3120117e74",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "ChatGPT Release Notes",
       "updated_at": "2026-11-24T12:06:40.394765"
     },
@@ -702,7 +702,7 @@
         "Join OpenAI Academy today"
       ],
       "content_hash": "b0fd7b7f54e5",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Codex Academy",
       "updated_at": null
     },
@@ -750,7 +750,7 @@
         "Start building with Codex"
       ],
       "content_hash": "5f1b0267fbb3",
-      "last_seen_at": "2026-11-29T12:02:06.325807",
+      "last_seen_at": "2026-11-30T12:02:06.579584",
       "title": "Codex Overview",
       "updated_at": null
     }
@@ -762,6 +762,13 @@
       "source": "OpenAI",
       "title": "Scaling Git at OpenAI",
       "url": "https://openai.com/index/scaling-git-at-openai"
+    },
+    "00bc4dda32e0e51be793e00f12ecbb4caa034d78": {
+      "kind": "Blog",
+      "sent_at": "2026-11-30T12:05:08.043943",
+      "source": "OpenAI Help",
+      "title": "Using Codex with your ChatGPT plan",
+      "url": "https://help.openai.com/en/articles/11369540-codex-in-chatgpt"
     },
     "00e82a92f412a3a8a70d67a6fc878f34ce962483": {
       "kind": "Blog",
@@ -854,13 +861,6 @@
       "title": "Quoting Ben Hylak",
       "url": "https://simonwillison.net/2026/Oct/29/ben-hylak/"
     },
-    "126dcf4e90f5febc71e566049ff22f3d1420c550": {
-      "kind": "Paper",
-      "sent_at": "2026-10-15T12:05:43.021655",
-      "source": "arXiv",
-      "title": "Maximising Transparency in Context Compaction Improves Retention of Facts and Commitments for Lightweight Coding Agents",
-      "url": "http://arxiv.org/abs/2610.20116v1"
-    },
     "14f9a915a419da30d4d1c1ecad5fdbb284803da9": {
       "kind": "Blog",
       "sent_at": "2026-11-12T12:07:21.804887",
@@ -930,13 +930,6 @@
       "source": "Simon Willison",
       "title": "Building a multiplayer game world with autonomous Fable-class models",
       "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/"
-    },
-    "254c3e67d3dfc8b6437cc43d33afcde858c64ee7": {
-      "kind": "Blog",
-      "sent_at": "2026-10-15T12:05:43.021655",
-      "source": "GitHub Engineering",
-      "title": "From 2,500 requests to 24: Rebuilding star history without the stargazers",
-      "url": "https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers/"
     },
     "284177c0015e0342c872734fdae86d57ecbb7ce6": {
       "kind": "Blog",
@@ -1792,13 +1785,6 @@
       "title": "0.162.1",
       "url": "https://github.com/fastapi/fastapi/releases/tag/0.162.1"
     },
-    "b6b09d9b696861ee46f999c97113d7f28e3a2e5a": {
-      "kind": "Blog",
-      "sent_at": "2026-10-15T12:05:43.021655",
-      "source": "Anthropic Docs",
-      "title": "Anthropic Release Notes",
-      "url": "https://docs.anthropic.com/en/release-notes/overview"
-    },
     "b6b7083a4edc596c935c01ccaae2291158afbf4f": {
       "kind": "Blog",
       "sent_at": "2026-10-22T12:06:09.234325",
@@ -2154,7 +2140,6 @@
     "https://blog.cloudflare.com/emudhra-certificate-compromise/": "2026-10-21T12:07:40.757503",
     "https://blog.cloudflare.com/emudhra-patching/": "2026-10-31T12:06:05.973708",
     "https://blog.cloudflare.com/full-transaction-waf/": "2026-10-22T12:06:09.234476",
-    "https://blog.cloudflare.com/hyperdrive-mysql/": "2026-10-15T12:05:43.021804",
     "https://blog.cloudflare.com/internet-traffic-2026-us-election/": "2026-11-20T12:06:00.163486",
     "https://blog.cloudflare.com/java4shell-waf-protection/": "2026-11-19T12:05:47.608431",
     "https://blog.cloudflare.com/k-isms/": "2026-10-23T12:05:56.559813",
@@ -2184,10 +2169,8 @@
     "https://blog.cloudflare.com/verified-bots-accountability/": "2026-10-17T12:04:55.267019",
     "https://blog.cloudflare.com/vole-mole/": "2026-11-07T12:06:31.489883",
     "https://blog.cloudflare.com/webmcp-commerce/": "2026-10-22T12:06:09.234476",
-    "https://blog.cloudflare.com/yandex-outage/": "2026-10-15T12:05:43.021804",
     "https://blog.cloudflare.com/zero-wire/": "2026-11-04T12:06:28.376355",
     "https://openai.com/index/accelerating-engineering-for-the-physical-world": "2026-11-04T12:06:28.376355",
-    "https://openai.com/index/amp-beyond-coding": "2026-10-15T12:05:43.021804",
     "https://openai.com/index/att-legal": "2026-10-22T12:06:09.234476",
     "https://openai.com/index/broad-access-through-consistent-standards": "2026-10-22T12:06:09.234476",
     "https://openai.com/index/building-scientific-understanding-with-academic-communities": "2026-10-27T12:06:30.845735",
@@ -2230,7 +2213,6 @@
     "https://openai.com/index/scaling-storage-one-billion-users-part-two": "2026-10-24T12:06:33.888920",
     "https://openai.com/index/searching-for-distant-planets-with-astra": "2026-11-25T12:06:37.718873",
     "https://openai.com/index/securing-our-frontier-model-training-environment": "2026-10-24T12:06:33.888920",
-    "https://openai.com/index/sentinelone": "2026-10-15T12:05:43.021804",
     "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure": "2026-11-05T12:06:48.489100",
     "https://openai.com/index/step-toward-defining-the-standard-model": "2026-11-16T12:05:47.751347",
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": "2026-11-17T12:05:42.137677",
@@ -2239,9 +2221,7 @@
     "https://openai.com/index/terminal-x": "2026-10-21T12:07:40.757503",
     "https://openai.com/index/the-future-of-the-firm": "2026-10-29T12:06:53.602298",
     "https://openai.com/index/the-kings-trust-and-openai": "2026-11-16T12:05:47.751347",
-    "https://openai.com/index/third-moment-research": "2026-10-15T12:05:43.021804",
     "https://openai.com/index/updated-model-spec": "2026-10-30T12:06:54.945777",
-    "https://www.anthropic.com/news/2026-us-midterms": "2026-10-15T12:05:43.021804",
     "https://www.anthropic.com/news/an-update-on-independent-evaluators": "2026-10-16T12:05:32.016399",
     "https://www.anthropic.com/news/announcements": "2026-10-23T12:05:56.559813",
     "https://www.anthropic.com/news/features": "2026-10-21T12:07:40.757503",
