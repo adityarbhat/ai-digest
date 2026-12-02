@@ -47,7 +47,7 @@
         "code.claude.com : demos, pricing, and product details"
       ],
       "content_hash": "643439a00f3f",
-      "last_seen_at": "2026-12-01T12:01:42.847153",
+      "last_seen_at": "2026-12-02T12:01:46.020306",
       "title": "Claude Code Overview",
       "updated_at": "2026-11-25T12:06:37.718739"
     },
@@ -154,7 +154,7 @@
         "Extend Claude Code"
       ],
       "content_hash": "1a3e7cce140b",
-      "last_seen_at": "2026-12-01T12:01:42.847153",
+      "last_seen_at": "2026-12-02T12:01:46.020306",
       "title": "Claude Code Tutorials",
       "updated_at": "2026-11-22T12:05:23.989634"
     },
@@ -165,6 +165,8 @@
         "The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.",
         "For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .",
         "For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.",
+        "December 1, 2026",
+        "We\u2019ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .",
         "November 30, 2026",
         "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .",
         "We\u2019ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .",
@@ -212,14 +214,9 @@
         "November 12, 2026",
         "We\u2019ve launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.",
         "November 9, 2026",
-        "We\u2019ve launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 ( claude-mythos-5-2 ) offers the same capabilities only to organizations verified through Anthropic\u2019s verification programs, such as the Cyber Verification Program . Both models have a 1M token context window , 128k max output tokens, and always-on adaptive thinking . They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What\u2019s new in Claude Fable 5.2 for API changes and migration guidance. For model-specific prompting patterns, see Prompting Claude Fable 5.2 .",
-        "Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see When prefix_mismatch_behavior is unset ). If your code edits the system prompt, tools , or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch, check whether your code edits the prefix .",
-        "Claude Fable 5.2 and Claude Mythos 5.2 read other models\u2019 thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.",
-        "No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation .",
-        "Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See Migrate from computer_20251124 .",
-        "With the advisor tool , which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor\u2019s model to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See Model compatibility .",
-        "Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren\u2019t available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements .",
-        "Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See Preserved thinking .",
+        "We\u2019ve launched Claude Fable 5.2 ( claude-fable-5-2 ) and Claude Mythos 5.2 ( claude-mythos-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic\u2019s verification programs, such as the Cyber Verification Program . Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What\u2019s new in Claude Fable 5.2 , the Claude Fable 5.2 and Claude Mythos 5.2 migration guide , and Prompting Claude Fable 5.2 .",
+        "Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system , tools , or earlier messages . No other model reads their thinking blocks, so the API drops those blocks on a switch , with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset . As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.",
+        "Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren\u2019t available under zero data retention unless expressly authorized by Anthropic.",
         "Dreams (research preview) now supports Claude Fable 5.2. See Supported models .",
         "We\u2019ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: \"fast\" on your request, with no beta header.",
         "November 5, 2026",
@@ -308,7 +305,7 @@
         "The Compliance API local session endpoints now also return transcripts of Claude in Chrome sessions ( product_surface value claude_in_chrome ), in beta for Claude Enterprise organizations, with your existing Compliance Access Key and the read:compliance_user_data scope. See Sessions on users\u2019 machines .",
         "September 14, 2026",
         "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary. On models with preserved thinking, the thinking in those kept turns can stay valid.",
-        "With the thinking-binding-controls-2026-08-01 beta header, the input_transformations response field gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check on a request where the API doesn\u2019t enforce that check: on Claude Fable 5.1, for example, a request from an account created before August 31, 2026, with prefix_mismatch_behavior unset. The block still reaches the model unchanged. Log these entries to find history edits in production traffic before you opt into enforcement. See Set the mismatch behavior and read input_transformations .",
+        "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn\u2019t enforce the check on that request. Log these entries to find edits to system , tools , or earlier messages before you enforce the check with prefix_mismatch_behavior . See Watch production traffic .",
         "September 10, 2026",
         "Claude Managed Agents permission policies now include auto : the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval. agent.tool_use and agent.mcp_tool_use events report how each call was evaluated in an evaluation field alongside evaluated_permission . See Let the server evaluate each call with auto .",
         "Version 1.32.0 of the ant CLI adds ant beta:sessions connect , which attaches your terminal to a Claude Managed Agents session. You can follow the session live, send messages, and allow or deny tool calls that are waiting for approval. Pass --web to serve the Claude Console\u2019s session viewer locally and open the session there instead. See Connect to a Managed Agents session from your terminal .",
@@ -319,17 +316,20 @@
         "Per-message effort changes, in beta, are also available on Google Cloud for Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5, with the same mid-conversation-output-config-2026-07-01 beta header.",
         "September 1, 2026",
         "We\u2019ve launched Claude Fable 5.1 ( claude-fable-5-1 ), the successor to Claude Fable 5 for long-running agentic coding, knowledge work, and research. For Project Glasswing participants, we\u2019ve also launched Claude Mythos 5.1 ( claude-mythos-5-1 ). Both models support a 1M token context window by default, 128k max output tokens, and always-on adaptive thinking . They cost $10 / $50 USD per MTok, the same as Claude Fable 5, with cache reads cut to $0.25 USD per MTok. Claude Fable 5.1 is available on the Claude API, Claude in Amazon Bedrock , and Claude Platform on AWS . It\u2019s also on Claude Models on Google Cloud (Google managed) and Claude in Microsoft Foundry . See Claude Fable 5.1 for specifications.",
-        "Prompt cache reads on Claude Fable 5.1 and Claude Mythos 5.1 cost $0.25 USD per million tokens: 0.025x the base input price, compared with 0.1x on other models. Cache writes are unchanged. See Prompt caching pricing ."
+        "Prompt cache reads on Claude Fable 5.1 and Claude Mythos 5.1 cost $0.25 USD per million tokens: 0.025x the base input price, compared with 0.1x on other models. Cache writes are unchanged. See Prompt caching pricing .",
+        "On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren\u2019t supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs .",
+        "Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are preserved across turns only for the model that produced them or a newer one. The API drops a block replayed to an earlier model. On Claude Fable 5.1, the API also checks that nothing before a block has changed . If system , tools , or an earlier message changed, replaying the block returns a 400 error for accounts that are new on or after August 31, 2026. On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, that goes by first use of any Claude model there . The thinking-binding-controls-2026-08-01 beta header reports dropped blocks in an input_transformations response field. It also lets you set prefix_mismatch_behavior to reject or drop blocks that fail the check.",
+        "Per-message effort changes are in beta on Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5 on the Claude API. Add a role: \"system\" message with output_config.effort inside messages to change effort for later turns while preserving the prompt cache. Include the mid-conversation-output-config-2026-07-01 beta header in your requests. See Per-message effort ."
       ],
-      "content_hash": "1ae3d5e00a2e",
-      "last_seen_at": "2026-12-01T12:05:30.930917",
+      "content_hash": "adb3b1a5aabf",
+      "last_seen_at": "2026-12-02T12:05:07.539159",
       "title": "Anthropic Release Notes",
-      "updated_at": "2026-12-01T12:05:30.930917"
+      "updated_at": "2026-12-02T12:05:07.539159"
     },
     "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt": {
       "blocks": [
         "Prompt engineering best practices for ChatGPT",
-        "Learn how to craft effective prompts to get the best out of ChatGPT",
+        "Learn how to craft effective prompts to get the best out of ChatGPT.",
         "This guide provides resources to help ChatGPT users craft effective prompts for high-quality responses.",
         "What is a prompt?",
         "A prompt for a Large Language Model (LLM) is a text input that initiates a conversation or triggers a response from the model. However, it can be in other forms such as an image or audio.",
@@ -351,10 +351,10 @@
         "ChatGPT Custom Instructions",
         "ChatGPT Capabilities"
       ],
-      "content_hash": "e9db8f6057f2",
-      "last_seen_at": "2026-12-01T12:01:42.847153",
+      "content_hash": "6ba90934196c",
+      "last_seen_at": "2026-12-02T12:05:07.539159",
       "title": "Prompt engineering best practices for ChatGPT",
-      "updated_at": null
+      "updated_at": "2026-12-02T12:05:07.539159"
     },
     "https://help.openai.com/en/articles/11369540-codex-in-chatgpt": {
       "blocks": [
@@ -432,7 +432,20 @@
         "If your Enterprise workspace uses token-based billing in USD, contact your workspace admin to check the workspace budget, your effective user limit, and the reset period shown for each control. Follow your organization's process for requesting additional usage. For workspace controls, see: Manage usage limits and overages in ChatGPT Enterprise and Edu . Check the limit notice for the options available to your account. You may be able to add credits, use an available reset, upgrade, or wait until the displayed reset time. Eligible Plus and Pro users can buy credits without changing plans . If purchased credits appear missing, first check that you\u2019re in the correct account or workspace and review your recent usage. The credits guide also explains how a negative balance can affect a later purchase.",
         "Can Support investigate my Work or Codex usage?",
         "On personal plans, Support can\u2019t investigate why you reached a limit sooner than you expected or why you used more credits than you expected. We don\u2019t audit individual accounts on request, verify whether a task used the right amount, or provide a breakdown by message or task.",
-        "You can check your remaining allowance and reset times in Settings \u2192 Usage . Learn how the five-hour and weekly limits work and why some tasks use more of your allowance.",
+        "How can I review my usage?",
+        "On a personal plan, open Settings > Usage in ChatGPT to check your remaining allowance, reset times, and credit balance.",
+        "In the Codex desktop app:",
+        "Open Settings .",
+        "Select Usage & billing .",
+        "Select Analytics .",
+        "Credits history shows credits used over time, grouped by product. Select a period that includes the day you want to check.",
+        "In Usage history , select By model to see which models you used across your plan allowance and credits.",
+        "If you see Top chats , select Credits used to sort recent chats. Expand a chat to see its models, reasoning effort, and speed when available.",
+        "Top chats shows recent chats on this device. Each total covers the chat\u2019s lifetime, including work by subagents, even if you select a shorter date range in the charts.",
+        "Learn how the 5-hour and weekly limits work and why some tasks use more of your allowance.",
+        "What happens if there\u2019s an issue with my usage?",
+        "We look for errors in how Work and Codex count usage and deduct credits. When we investigate an issue, we can often tell who was affected, even if they haven\u2019t contacted Support.",
+        "If a credit purchase or paid reset hasn\u2019t appeared, sign in to the account you used to pay and refresh Usage . If the purchase is still missing, contact Support with the purchase date and receipt reference.",
         "Does using Codex guarantee that my task will be completed successfully?",
         "No. On personal plans, your subscription provides access to Codex and includes a usage allowance. It does not guarantee that Codex will complete a task successfully or produce a particular result within your available usage.",
         "Codex may misunderstand instructions, make mistakes, or produce unexpected results. This work can still count toward your usage limits or consume credits.",
@@ -499,20 +512,28 @@
         "For a restrictive alternative, set sandbox_mode = \"read-only\" and approval_policy = \"on-request\".",
         "Restart Codex after updating your configuration. The project-level trust_level = \"untrusted\" setting is separate and remains supported."
       ],
-      "content_hash": "662014192147",
-      "last_seen_at": "2026-12-01T12:05:30.930917",
+      "content_hash": "fa621f4881c5",
+      "last_seen_at": "2026-12-02T12:05:07.539159",
       "title": "Using Codex with your ChatGPT plan",
-      "updated_at": "2026-12-01T12:05:30.930917"
+      "updated_at": "2026-12-02T12:05:07.539159"
     },
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
       "blocks": [
         "ChatGPT release notes",
         "Review the latest updates and release notes for ChatGPT.",
+        "December 1, 2026",
+        "Find movies and showtimes in ChatGPT",
+        "ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider\u2019s website. Ask about a movie, theater, or location to plan your next trip to the movies.",
+        "Movie search is rolling out gradually in the United States on ChatGPT Free, Go, and Plus, and when you\u2019re not signed in. It may not be available to everyone yet. You don\u2019t need to connect to a ticket-provider account to search. Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats.",
+        "For more information, see Searching the web with ChatGPT .",
+        "Buy gift cards directly in ChatGPT",
+        "We\u2019re introducing a new way to buy digital gift cards directly in ChatGPT, alongside existing retailer options.",
+        "This is rolling out in the United States on ChatGPT web and desktop. When Buy a gift card appears in Settings , choose an amount and design, then send your gift card. Recipients can redeem their gift card at chatgpt.com/redeem and use the balance for eligible subscription and credit purchases on ChatGPT web.",
+        "Learn how to buy and redeem OpenAI gift cards .",
         "November 30, 2026",
         "Find live events in ChatGPT",
         "ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. Search for events in a city or at a venue, review the event details, and follow a ticket-provider link to buy tickets on the provider\u2019s website. Live event results or ticket links do not reserve a ticket; purchases must be completed to secure a ticket.",
         "Live event search is rolling out gradually in the United States for paid and free ChatGPT users, excluding Teams, Business, and Enterprise.",
-        "For more information, see Searching the web with ChatGPT .",
         "November 20, 2026",
         "ChatGPT Space is rolling out to Plus",
         "Starting today, ChatGPT Space is rolling out globally to Plus users ages 18 and older. In Space, you can create interactive pages and presentations with ChatGPT, then invite other people with Space access to build on them with you. You can also set pages and slides to automatically update based on your connected apps and tools.",
@@ -657,20 +678,12 @@
         "Turn a conversation into a Page, start from a template, or begin writing directly in Space. Edit the text yourself or ask ChatGPT to revise it, add charts, or create interactive content. Collaborators can work on the same Page and leave comments, with each person using their own ChatGPT.",
         "Pages follow Space\u2019s availability and sharing settings. Sharing a Page does not give other people access to your private chats or memory; information added to the Page is visible to people who can view it.",
         "Creating, editing, and scheduling Sites",
-        "Site owners and editors on Plus and Pro can select Edit site from a published Site in a desktop browser to continue editing in ChatGPT, review changes, and publish when ready.",
-        "Site owners can also create recurring cloud schedules from Automations . These updates are available where Sites is supported. Learn more about creating and managing Sites .",
-        "GPT-6.1 Sol in ChatGPT Work and Codex",
-        "GPT-6.1 Sol improves on GPT-6 Sol in agentic coding, computer use, and professional work. We\u2019re rolling it out in ChatGPT Work and Codex, starting with Pro users and expanding to Plus, Business, Enterprise, and Edu. Enterprise and Edu workspace owners can enable model access in Workspace settings > Permissions & roles, on the Workspace tab or through a custom role. Learn how to manage model access with role-based access control .",
-        "For availability and model selection, see: ChatGPT Work and Codex .",
-        "Meet your dot",
-        "We\u2019re introducing dots: always-on agents in ChatGPT that can take on ongoing work and keep making progress between conversations. Give your dot a goal, connect the apps it needs, and define what it can do on its own. Powered by GPT-6 Astra, your dot has its own cloud computer and can bring results back for your review.",
-        "Dots are rolling out gradually to eligible Pro and Business Premium users aged 18 and older in supported markets. Pro access excludes the European Economic Area, Switzerland, and the UK at launch. Enterprise access is a beta and is off by default. Create your dot in the ChatGPT desktop app or on desktop web.",
-        "For the next month, dots usage won\u2019t count toward eligible Pro, Business, and Enterprise users\u2019 plan allowances. After this period, we\u2019ll share usage terms for each plan."
+        "Site owners and editors on Plus and Pro can select Edit site from a published Site in a desktop browser to continue editing in ChatGPT, review changes, and publish when ready."
       ],
-      "content_hash": "fe89b963f6b6",
-      "last_seen_at": "2026-12-01T12:05:30.930917",
+      "content_hash": "8c7d14056028",
+      "last_seen_at": "2026-12-02T12:05:07.539159",
       "title": "ChatGPT Release Notes",
-      "updated_at": "2026-12-01T12:05:30.930917"
+      "updated_at": "2026-12-02T12:05:07.539159"
     },
     "https://openai.com/academy/codex/": {
       "blocks": [
@@ -707,7 +720,7 @@
         "Join OpenAI Academy today"
       ],
       "content_hash": "b0fd7b7f54e5",
-      "last_seen_at": "2026-12-01T12:01:42.847153",
+      "last_seen_at": "2026-12-02T12:01:46.020306",
       "title": "Codex Academy",
       "updated_at": null
     },
@@ -755,7 +768,7 @@
         "Start building with Codex"
       ],
       "content_hash": "5f1b0267fbb3",
-      "last_seen_at": "2026-12-01T12:01:42.847153",
+      "last_seen_at": "2026-12-02T12:01:46.020306",
       "title": "Codex Overview",
       "updated_at": null
     }
@@ -929,6 +942,13 @@
       "title": "Agent-R$^2$: Scaling Agents for Realistic Productivity Work via Real-Source Data Synthesis",
       "url": "http://arxiv.org/abs/2611.08219v1"
     },
+    "1f266f5797b8099b172f28d16f704bd7eca13187": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "OpenAI Help",
+      "title": "ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
     "1f81bf923bcdc07b0e13463818768ce81337efa6": {
       "kind": "Blog",
       "sent_at": "2026-11-11T12:06:20.938683",
@@ -942,6 +962,13 @@
       "source": "Simon Willison",
       "title": "Building a multiplayer game world with autonomous Fable-class models",
       "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/"
+    },
+    "229ebe4b18b5e244419ca64a345314818b5863a1": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "Anthropic Docs",
+      "title": "Anthropic Release Notes",
+      "url": "https://docs.anthropic.com/en/release-notes/overview"
     },
     "284177c0015e0342c872734fdae86d57ecbb7ce6": {
       "kind": "Blog",
@@ -1370,6 +1397,13 @@
       "title": "Resilience testing your agents on Amazon Bedrock AgentCore",
       "url": "https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore/"
     },
+    "5e8e8184e3749d202971ef410b66346a83eecc23": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "HuggingFace",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
     "610aed789cf47217b8065c9678f1942d0f98846b": {
       "kind": "Blog",
       "sent_at": "2026-11-13T12:07:35.148419",
@@ -1405,6 +1439,13 @@
       "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
       "url": "http://arxiv.org/abs/2611.32946v1"
     },
+    "6cc4bc8edac00993d636375c9ae45f810b7f2a6e": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "Hacker News",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0"
+    },
     "6fa7b06d6fe445129e6967a4905de015be81fcfe": {
       "kind": "Blog",
       "sent_at": "2026-11-25T12:06:37.718739",
@@ -1439,6 +1480,13 @@
       "source": "Simon Willison",
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    "76276e19a123ba6b024ae1c9b2b42b275b646cfb": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "HuggingFace",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
     },
     "792abee5165eec0cce2bdf5ef5847e326f0565dc": {
       "kind": "Blog",
@@ -1537,6 +1585,13 @@
       "source": "Supabase Blog",
       "title": "Set up Supabase for every Expo environment in one command",
       "url": "https://supabase.com/blog/set-up-supabase-for-every-expo-environment-in-one-command"
+    },
+    "8a3d61d5b414d89e5933125af237ecd2afa67d74": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "OpenAI Help",
+      "title": "Using Codex with your ChatGPT plan",
+      "url": "https://help.openai.com/en/articles/11369540-codex-in-chatgpt"
     },
     "8aeda62a83ffd9679139bfa8f29a1b244719faf9": {
       "kind": "Blog",
@@ -1776,6 +1831,13 @@
       "title": "System Optimizations for Cost-Efficient Agent Harnesses",
       "url": "http://arxiv.org/abs/2611.12122v1"
     },
+    "b2597c37368d611160d71319a673282efb011cd8": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "Simon Willison",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/"
+    },
     "b2f124bf659f530c00df3325ad83226b80d8d992": {
       "kind": "Blog",
       "sent_at": "2026-11-14T12:06:33.029264",
@@ -1838,6 +1900,13 @@
       "source": "Anthropic Docs",
       "title": "Anthropic Release Notes",
       "url": "https://docs.anthropic.com/en/release-notes/overview"
+    },
+    "c665960f653bf91acbaaeec2e9fca643b10b7430": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "BAIR Blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
     },
     "c78ecd89b37f829f8adb82c1304bd4935172c421": {
       "kind": "Blog",
@@ -1950,6 +2019,20 @@
       "source": "OpenAI",
       "title": "Build more responsive apps with the Decisions API",
       "url": "https://openai.com/index/decisions-api"
+    },
+    "de00c311e0d72cba0db57a95aaadc8c8b36fda34": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "Hacker News",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    "de69373681e190546b66d4bae21990f70463ea0e": {
+      "kind": "Blog",
+      "sent_at": "2026-12-02T12:05:07.539159",
+      "source": "OpenAI Help",
+      "title": "Prompt engineering best practices for ChatGPT",
+      "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
     },
     "dfb615500350f48548ba9e7ad1586ad7820707cc": {
       "kind": "Blog",
@@ -2183,6 +2266,7 @@
     "https://openai.com/index/legora-agentic-operating-system-for-legal-work": "2026-10-28T12:05:39.312639",
     "https://openai.com/index/low-resource-programming-languages": "2026-10-20T12:05:14.915294",
     "https://openai.com/index/lvmh-media-division-partnership": "2026-11-16T12:05:47.751347",
+    "https://openai.com/index/openai-aws-reinvent-2026": "2026-12-02T12:05:07.539323",
     "https://openai.com/index/openai-models-google-cloud": "2026-10-22T12:06:09.234476",
     "https://openai.com/index/openai-nask-ai-safety-security-partnership": "2026-10-23T12:05:56.559813",
     "https://openai.com/index/openai-servicenow-partnership-expansion": "2026-10-29T12:06:53.602298",
